@@ -1,0 +1,77 @@
+/* Police de toute la page */
+body {
+    font-family: Roboto, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+
+/* Barre de navigation */
+.navbar {
+    background-color: #222;
+    padding: 20px;
+}
+
+
+/* Transformer la navigation en ligne */
+.navbar ul {
+    list-style: none;
+    padding: 0;
+    margin-left: 40%;
+}
+
+.navbar li {
+    display: inline;
+    margin-right: 20px;
+}
+
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+
+/* Logo */
+.logo {
+    color: orange;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+
+/* Section principale */
+.home {
+    text-align: center;
+    padding: 50px;
+}
+
+
+.title {
+    color: #333;
+    font-size: 40px;
+}
+
+
+.description {
+    color: gray;
+    font-size: 20px;
+}
+
+
+/* Bouton */
+.btn {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+}
+
+
+/* Section About */
+.about {
+    background-color: white;
+    margin: 30px;
+    padding: 20px;
+}
